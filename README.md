@@ -1,10 +1,5 @@
 <div style="text-align: center;">
-  <a href="https://modrinth.com/resourcepack/british-road-sign-fonts">
-    <img alt="Available on Modrinth" height="56" src="https://unpkg.com/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg">
-  </a>
-  <a href="https://www.curseforge.com/minecraft/texture-packs/british-road-sign-fonts">
-    <img alt="Available on CurseForge" height="56" src="https://unpkg.com/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg">
-  </a>
+  <a href="https://modrinth.com/resourcepack/british-road-sign-fonts" style="margin-right: 8px;"><img alt="Available on Modrinth" height="56" src="https://unpkg.com/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg"></a><a href="https://www.curseforge.com/minecraft/texture-packs/british-road-sign-fonts"><img alt="Available on CurseForge" height="56" src="https://unpkg.com/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg"></a>
 </div>
 
 # British Road Sign Fonts
