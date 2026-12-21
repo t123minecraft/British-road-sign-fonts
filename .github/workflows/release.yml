@@ -165,6 +165,7 @@ jobs:
             26.2
             26.3
             26.4
+            26.4.1
 
       - name: Upload to CurseForge
         uses: Kir-Antipov/mc-publish@v3
@@ -221,3 +222,4 @@ jobs:
             26.2
             26.3
             26.4
+            26.4.1
