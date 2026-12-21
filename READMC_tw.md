@@ -1,6 +1,25 @@
-**English: https://github.com/T123Minecraft/British-road-sign-fonts/blob/main/README.md**
+<p align="center">
+  <a href="https://modrinth.com/resourcepack/british-road-sign-fonts">
+    <img alt="Available on Modrinth" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg">
+  </a>
+  &nbsp;
+  <a href="https://www.curseforge.com/minecraft/texture-packs/british-road-sign-fonts">
+    <img alt="Available on CurseForge" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg">
+  </a>
+</p>
 
 # British Road Sign Fonts
+<p align="left">
+  <a href="https://github.com/T123Minecraft/British-road-sign-fonts/blob/main/README_cn.md">
+    <img alt="简体中文" height=24 style="vertical-align:middle"
+         src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-README-2ea44f?style=for-the-badge&logo=googletranslate&logoColor=white">
+  </a>
+  &nbsp;
+  <a href="https://github.com/T123Minecraft/British-road-sign-fonts/blob/main/README.md">
+    <img alt="English" height="24" style="vertical-align:middle"
+         src="https://img.shields.io/badge/English-README-8250DF?style=for-the-badge&labelColor=24292F&logo=googletranslate&logoColor=white">
+  </a>
+</p>
 
 這是由T123Minecraft製作（資源包檔案由T123Minecraft打包和編輯）、***生成式AI輔助（程式碼主要由ChatGPT和DeepSeek生成）*** 的英國道路標識字型資源包，可以在原版使用，也可以配合**迷上城建**或/和**雲北城建**一起使用，不包含 Transport Medium (Greek)、Old Road Sign Font 和 AES Ministry 三種字型。
 
