@@ -5,8 +5,8 @@
 # British Road Sign Fonts
 
 <p>
-  <a href="README_cn.md"><img alt="简体中文" height="24" style="margin-right:6px" src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-README-2ea44f?style=for-the-badge&logo=googletranslate&logoColor=white"></a>
-  <a href="README.md"><img alt="English" height="24" src="https://img.shields.io/badge/English-README-8250DF?style=for-the-badge&labelColor=24292F&logo=googletranslate&logoColor=white"></a>
+  <a href="README_cn.md"><img alt="简体中文" height="24" style="margin-right:6px" src="pictures/简体中文-README-2ea44f.svg"></a>
+  <a href="README.md"><img alt="English" height="24" src="pictures/English-README-8250DF.svg"></a>
 </p>
 
 這是由T123Minecraft製作（資源包檔案由T123Minecraft打包和編輯）、***生成式AI輔助（程式碼主要由ChatGPT和DeepSeek生成）*** 的英國道路標識字型資源包，可以在原版使用，也可以配合**迷上城建**或/和**雲北城建**一起使用，不包含 Transport Medium (Greek)、Old Road Sign Font 和 AES Ministry 三種字型。
